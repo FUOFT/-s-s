@@ -4,4 +4,4 @@
 - клан зюзя ᴨᴩобᴧᴇʍ
 - Silverway project
 
-![V5.2.png](https://github.com/FUOFT/-s-s/blob/13744e05802e69e5bad8b4781195bef536d7a440/V5.2.png)
+![V8.2.png](https://github.com/FUOFT/fuoft-vistuals/blob/5b536f3193e13fa0b4f1ddb7900d603e184a060c/image.png)
